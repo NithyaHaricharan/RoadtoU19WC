@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Road to U19 World Cup launch pack</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1222);--ink:light-dark(#14213d,#eef2fb);--mute:light-dark(#55617a,#a9b5cf);--card:light-dark(#f2f5fb,#16213b);--line:light-dark(#dde3ef,#26324f);--navy:#14213d;--red:#c8102e;--gold:#c9a227}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+.w{max-width:1240px;margin:0 auto;padding:0 max(28px,5vw)}
+header{background:var(--navy);color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:center;padding-top:36px;padding-bottom:40px}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.brand img{height:64px;background:#fff;border-radius:12px;padding:6px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:0 0 12px;font-weight:900}
+.lede{color:#cadcfc;max-width:60ch;margin:0 0 20px}
+.teams{display:flex;flex-wrap:wrap;gap:10px}
+.team{display:flex;align-items:center;gap:10px;background:#1e2d52;border-radius:12px;padding:8px 12px 8px 8px;font-weight:700;font-size:15px}
+.team img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:8px;padding:3px}
+.team.cmx{background:var(--red)}
+.hero figure{margin:0}
+.hero figure img{width:100%;border-radius:14px;display:block;box-shadow:0 10px 40px #0006}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+nav a{flex:none;text-decoration:none;font-weight:600;font-size:14px;padding:10px 12px;border-radius:8px;color:var(--mute)}
+nav a:hover,nav a:focus-visible{background:var(--card);color:var(--ink)}
+@media(max-width:900px){nav{position:static}.hero{grid-template-columns:minmax(0,1fr)}}
+section{padding:44px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(26px,3.4vw,36px);line-height:1.1;margin:0 0 6px;font-weight:800}
+.sub{color:var(--mute);margin:0 0 24px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-bottom:28px}
+.kpi{background:var(--card);border-radius:14px;padding:18px}
+.kpi b{display:block;font-size:clamp(28px,3.4vw,40px);line-height:1;font-weight:900}
+.kpi span{font-size:14px;color:var(--mute)}
+.kpi.hot{background:var(--red);color:#fff}.kpi.hot span{color:#ffe3e7}
+@media(max-width:700px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+h3{font-size:19px;margin:0 0 12px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5em;gap:10px;align-items:center;font-size:15px;margin-bottom:8px}
+.bar i{display:block;height:20px;background:var(--navy);border-radius:4px}
+:root[data-theme=dark] .bar i{background:#5b7bd5}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .bar i{background:#5b7bd5}}
+.bar .n{text-align:end;font-weight:700}
+.bar.tot{border-top:2px solid var(--ink);padding-top:8px;font-weight:800}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:600}
+td.num,th.num{text-align:end;white-space:nowrap}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:var(--card)}
+.tag.t20{background:#fde7ea;color:#8a0b20}.tag.t35{background:#e6ecfb;color:#14213d}.tag.l{background:#f7eccb;color:#6b5410}.tag.r{background:transparent;border:1px dashed var(--mute);color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+.phases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ph{background:var(--card);border-radius:14px;padding:18px}
+.ph b{display:block;font-size:13px;color:var(--red);font-weight:800}
+.ph h3{margin:4px 0 6px}
+.ph p{margin:0;font-size:15px}
+@media(max-width:820px){.phases{grid-template-columns:minmax(0,1fr)}}
+.per{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.per span{background:var(--navy);color:#fff;border-radius:10px;padding:8px 12px;font-weight:700;font-size:15px}
+.files{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:820px){.files{grid-template-columns:minmax(0,1fr)}}
+.f{background:var(--card);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.f small{color:var(--mute);font-size:13px}
+.f p{margin:0;font-size:15px;flex:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--navy);color:#fff;font:600 15px Inter,sans-serif;text-decoration:none;cursor:pointer;margin-top:8px;align-self:flex-start}
+:root[data-theme=dark] .btn{background:#2c4590}
+.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.posters{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}
+.posters figure{flex:0 0 min(300px,78vw);scroll-snap-align:start;margin:0}
+.posters img{width:100%;border-radius:12px;display:block}
+.posters figcaption{font-size:14px;margin-top:6px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.posters .btn{min-height:36px;margin:0;padding:0 12px;font-size:13px}
+.pnav{display:flex;gap:8px;margin-bottom:12px}
+.logos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media(max-width:700px){.logos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lg{background:#fff;color:#14213d;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center;font-size:14px}
+.lg img{height:110px;width:100%;object-fit:contain;display:block;margin-bottom:10px}
+.lg a{font-size:13px;color:#55617a}
+.warn{background:light-dark(#fff6dd,#2b2410);border-radius:12px;padding:14px 16px;font-size:15px;margin-top:16px}
+footer{padding:28px 0 40px;color:var(--mute);font-size:14px}
+#msg{min-height:1.4em;font-size:14px;color:var(--red)}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;color:var(--mute);white-space:normal}.stack td:empty{display:none}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+ <div class="w hero">
+  <div>
+   <div class="brand"><img src="img/cmx-logo.png" alt="CMX Cricket Mechanics logo"></div>
+   <h1>Road to U19 World Cup: everything in one place</h1>
+   <p class="lede">Four drafted teams, 10 matches each at Gunter Sports Center, February 27 to May 9. Families pay $500 all-in, owners pay nothing, and CMX runs umpires, schedule and finances. Registration: January 10. After the 2027 season the focus moves to the 2030 group (born on or after Sep 1, 2010).</p>
+   <div class="teams">
+    <span class="team"><img src="img/dallas-xforia-giants.png" alt="">Xforia Dallas</span>
+    <span class="team"><img src="img/metroplex-tracers.png" alt="">Metroplex Tracers</span>
+    <span class="team"><img src="img/all-stars.png" alt="">Allstars</span>
+    <span class="team cmx"><img src="img/cmx-logo.png" alt="">CMX</span>
+   </div>
+  </div>
+  <figure><img src="img/poster-1-launch.jpg" alt="Launch poster: Competitive cricket is back in Dallas"></figure>
+ </div>
+</header>
+<nav><div class="w">
+ <a href="#money">Money</a><a href="#format">Format</a><a href="#schedule">Schedule</a><a href="#files">Decks, docs and model</a><a href="#posters">Posters</a><a href="#logos">Logos</a><a href="#open">Still open</a>
+</div></nav>
+
+<main>
+<section id="money"><div class="w">
+ <h2>$500 all-in covers the season, with a $157 gap taken from contingency</h2>
+ <p class="sub">64 players, 16 per team. No sponsor income and no franchise fee.</p>
+ <div class="kpis">
+  <div class="kpi hot"><b>$500</b><span>all-in player fee per season</span></div>
+  <div class="kpi"><b>$480</b><span>to the league per player ($30,720)</span></div>
+  <div class="kpi"><b>$20</b><span>to CMX as admin fee ($1,280)</span></div>
+  <div class="kpi"><b>$30,877</b><span>season cost, incl. 10% contingency</span></div>
+ </div>
+ <div class="two">
+  <div>
+   <h3>Where the $30,877 goes</h3>
+   <div id="bars"></div>
+   <p class="note">League share brings in $30,720, so it is $157 short. Hari's call: cover it from the $2,807 contingency. Break-even all-in fee is about $503.</p>
+  </div>
+  <div>
+   <h3>Match-day rates (Hari)</h3>
+   <div class="scroll"><table>
+    <thead><tr><th>Format</th><th class="num">Gunter</th><th class="num">Umpires / match</th><th class="num">Coach / team / match</th></tr></thead>
+    <tbody>
+     <tr><td>40/50 overs</td><td class="num">$1,000</td><td class="num">$140</td><td class="num">$140</td></tr>
+     <tr><td>T35</td><td class="num">$750</td><td class="num">$120</td><td class="num">$120</td></tr>
+     <tr><td>T20</td><td class="num">$500</td><td class="num">$100</td><td class="num">$100</td></tr>
+    </tbody></table></div>
+   <p class="note">One paid coach per team per match (two per match). Balls: 4 × $15 per match. Jerseys: $70 per player, included in the fee. Unused reserve days, streaming, stumps, scorer, water and ice cost nothing.</p>
+   <h3 style="margin-top:22px">What CMX earns (outside the league budget)</h3>
+   <div class="scroll"><table>
+    <tbody>
+     <tr><td>Admin fee, $20 × 64</td><td class="num">$1,280</td></tr>
+     <tr><td>Fitness program, 30% of players at $150</td><td class="num">$2,850</td></tr>
+     <tr><td>Fitness delivery cost, $40 each</td><td class="num">−$760</td></tr>
+     <tr><td><b>CMX net</b></td><td class="num"><b>$3,370</b></td></tr>
+    </tbody></table></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="format"><div class="w">
+ <h2>Every team plays 10 matches, the same mix of formats</h2>
+ <p class="sub">16 players per team from a snake draft, rosters lock, 90% attendance or the spot is backfilled. First ball 9:00 AM every match day. CMX is working the schedule to avoid clashes with HUB.</p>
+ <div class="phases">
+  <div class="ph"><b>Feb 27 to Mar 14</b><h3>Phase 1: long format</h3><p>Two 40/50-over matches each weekend (Sat and Sun), a full round robin. Mar 20–21 held as a rain reserve.</p></div>
+  <div class="ph"><b>Mar 27 to May 1</b><h3>Phase 2: no lights needed</h3><p>T20 at 9:00 AM, then T35 at 12:45 PM after a 30-minute gap. Each pair swaps formats the next weekend, then pairs rotate.</p></div>
+  <div class="ph"><b>May 8–9</b><h3>Finals day</h3><p>T20 for 3rd v 4th, then the T35 final, 1st v 2nd. May 15–16 held as reserve.</p></div>
+ </div>
+ <div class="per"><span>3 × 40/50 overs</span><span>3 × T35</span><span>3 × T20</span><span>1 finals-day match</span></div>
+</div></section>
+
+<section id="schedule"><div class="w">
+ <h2>Weekend schedule, with sunset at Gunter</h2>
+ <p class="sub">Sunsets for Gunter, TX (Central time). Daylight saving starts March 14, 2027.</p>
+ <table class="stack" id="fx">
+  <thead><tr><th>Date</th><th>Format</th><th>Match</th><th>Sunset</th></tr></thead>
+  <tbody></tbody>
+ </table>
+</div></section>
+
+<section id="files"><div class="w">
+ <h2>Decks, docs and the model</h2>
+ <p class="sub">Decks and the model download as files. The docs open in Claude for people they are shared with.</p>
+ <div class="files">
+  <div class="f"><small>PowerPoint · 12 slides</small><h3>Owner pitch deck</h3><p>For the three minor league owners: the case, pathway, format, benefits, CMX's role and the money.</p><a class="btn" href="files/Road_to_U19_World_Cup_Owner_Pitch.pptx" download>Download .pptx</a></div>
+  <div class="f"><small>PowerPoint · 10 slides</small><h3>Parent briefing deck</h3><p>Why families should join: structure, U19 pathway, minor league exposure, safety, $500 all-in cost.</p><a class="btn" href="files/Road_to_U19_World_Cup_Parent_Briefing.pptx" download>Download .pptx</a></div>
+  <div class="f"><small>Excel · Inputs, Budget, Scenarios, Fixtures</small><h3>Financial model</h3><p>Every cost line as a formula off the Inputs tab, with fee and sponsorship scenarios.</p><a class="btn" href="files/Road_to_U19_World_Cup_Financial_Model.xlsx" download>Download .xlsx</a></div>
+  <div class="f"><small>Doc</small><h3>Owner pitch</h3><p>The written proposal for owners, with the cost table and team logos.</p><a class="btn" href="https://claude.ai/artifact/LdZVtTrcqcnuWLJ7HtZsMN" target="_blank" rel="noopener">Open doc</a></div>
+  <div class="f"><small>Doc</small><h3>Season playbook</h3><p>Fixtures, draft, league operations, points, marketing plan and open questions.</p><a class="btn" href="https://claude.ai/artifact/Q5xUxnqejVVS7mfWMT3BVd" target="_blank" rel="noopener">Open doc</a></div>
+  <div class="f"><small>Doc</small><h3>Parent guide</h3><p>What families get, how the season works, eligibility, fees and registration.</p><a class="btn" href="https://claude.ai/artifact/W72gBfRJrQZrLptFZVKpTp" target="_blank" rel="noopener">Open doc</a></div>
+ </div>
+ <p id="msg" role="status"></p>
+</div></section>
+
+<section id="posters"><div class="w">
+ <h2>Seven posters: three for launch, four for parents</h2>
+ <p class="sub">1080 × 1350, sized for Instagram and WhatsApp.</p>
+ <div class="pnav"><button class="btn" id="pp" aria-label="Previous poster">Previous</button><button class="btn" id="pn" aria-label="Next poster">Next</button></div>
+ <div class="posters" id="pl" tabindex="0"></div>
+</div></section>
+
+<section id="logos"><div class="w">
+ <h2>Team logos</h2>
+ <p class="sub">From the official Minor League Cricket team pages (MiLC 2026), files served by CricClubs.</p>
+ <div class="logos" id="lg"></div>
+ <div class="warn">The minor league logos are only about 200 px on the site, so they are fine on screen but soft in print. Get a high-res file and written permission from each owner before anything goes public.</div>
+</div></section>
+
+<section id="open"><div class="w">
+ <h2>Still open</h2>
+ <ul>
+  <li>Registration link for the posters and parent materials (the date is set: January 10).</li>
+  <li>Final fixture days, once CMX has worked the schedule around HUB.</li>
+ </ul>
+</div></section>
+</main>
+<footer><div class="w">Prepared for Cricket Mechanics LLC. Draft launch materials, December 2026.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const cost=[["Grounds",15250],["Coaches",4760],["Jerseys",4480],["Contingency",2807],["Umpires",2380],["Balls",1200]];
+const usd=n=>"$"+n.toLocaleString("en-US");
+$("#bars").innerHTML=cost.map(([k,v])=>`<div class="bar"><span>${k}</span><i style="width:${(v/15250*100).toFixed(1)}%"></i><span class="n">${usd(v)}</span></div>`).join("")+`<div class="bar tot"><span>Total</span><span></span><span class="n">${usd(30877)}</span></div>`;
+const X="Xforia Dallas",M="Metroplex Tracers",A="Allstars",C="CMX";
+const fx=[
+["Sat Feb 27","l","40/50",`${X} v ${M}`,"6:21 PM"],
+["Sun Feb 28","l","40/50",`${A} v ${C}`,"6:22 PM"],
+["Sat Mar 6","l","40/50",`${M} v ${A}`,"6:27 PM"],
+["Sun Mar 7","l","40/50",`${C} v ${X}`,"6:28 PM"],
+["Sat Mar 13","l","40/50",`${X} v ${A}`,"6:32 PM"],
+["Sun Mar 14","l","40/50",`${M} v ${C}`,"7:33 PM"],
+["Mar 20–21","r","Reserve","Rain reserve, nothing scheduled",""],
+["Sat Mar 27","t20","T20 9:00",`${A} v ${C}`,"7:43 PM"],
+["","t35","T35 12:45",`${X} v ${M}`,""],
+["Sat Apr 3","t20","T20 9:00",`${X} v ${M}`,"7:48 PM"],
+["","t35","T35 12:45",`${A} v ${C}`,""],
+["Sat Apr 10","t20","T20 9:00",`${M} v ${C}`,"7:53 PM"],
+["","t35","T35 12:45",`${X} v ${A}`,""],
+["Sat Apr 17","t20","T20 9:00",`${X} v ${A}`,"7:58 PM"],
+["","t35","T35 12:45",`${M} v ${C}`,""],
+["Sat Apr 24","t20","T20 9:00",`${M} v ${A}`,"8:03 PM"],
+["","t35","T35 12:45",`${X} v ${C}`,""],
+["Sat May 1","t20","T20 9:00",`${X} v ${C}`,"8:08 PM"],
+["","t35","T35 12:45",`${M} v ${A}`,""],
+["Sat May 8","t20","T20 9:00","Finals day: 3rd v 4th","8:13 PM"],
+["","t35","T35 12:45","Final: 1st v 2nd",""],
+["May 15–16","r","Reserve","Finals reserve","8:18 PM"]];
+$("#fx tbody").innerHTML=fx.map(([d,c,f,m,s])=>`<tr><td>${d}</td><td><span class="tag ${c}">${f}</span></td><td>${m}</td><td>${s}</td></tr>`).join("");
+const posters=[["poster-1-launch","Launch"],["poster-2-player-registration","Player registration"],["poster-3-opening-match","Opening match"],["poster-4-parents-5-reasons","Parents: 5 reasons"],["poster-5-parents-long-format","Parents: long format"],["poster-6-parents-minor-league","Parents: minor league"],["poster-7-parents-safety","Parents: safety"]];
+$("#pl").innerHTML=posters.map(([f,t],i)=>`<figure><img src="img/${f}.jpg" alt="Poster ${i+1}: ${t}" loading="lazy"><figcaption><span>${i+1}. ${t}</span><a class="btn" href="files/posters/${f}.png" download>PNG</a></figcaption></figure>`).join("");
+const logos=[["dallas-xforia-giants","Dallas Xforia Giants","https://cricclubs.com/documentsRep/teamLogos/b31478a2-898e-4df3-b153-6ee99e2ca842.jpg"],["metroplex-tracers","MetroPlex Tracers","https://www.minorleaguecricket.com/MiLC/teams/DUCuR2s8AxOvYf5Syz9kyQ"],["all-stars","All Stars","https://www.minorleaguecricket.com/MiLC/teams/F_QKsjDzdbTfhf8fcNQNFg"],["cmx-logo","CMX Cricket Mechanics",""]];
+$("#lg").innerHTML=logos.map(([f,t,u])=>`<div class="lg"><img src="img/${f}.png" alt="${t} logo">${t}<br>${u?`<a href="${u}" target="_blank" rel="noopener">Source</a>`:`<a>CMX's own logo</a>`}</div>`).join("");
+const pl=$("#pl"),step=d=>{const f=pl.querySelector("figure");pl.scrollBy({left:d*((f?f.offsetWidth:300)+14),behavior:"smooth"})};
+$("#pp").onclick=()=>step(-1);$("#pn").onclick=()=>step(1);
+pl.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1)});
+}
+</script>
+</body>
+</html>
